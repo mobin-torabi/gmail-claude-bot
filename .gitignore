@@ -1,0 +1,19 @@
+# secrets / personal (NEVER commit)
+.env
+credentials.json
+token.json
+*.token.json
+sheet_id.txt
+last_history.txt
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# os / logs
+*.log
+.DS_Store
+Thumbs.db
